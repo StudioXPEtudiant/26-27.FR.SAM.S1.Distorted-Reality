@@ -10,6 +10,7 @@ void vertex() {
 	POSITION = vec4(VERTEX.xy, 1.0, 1.0);
 }
 
+
 void fragment() {
 	vec2 tex_size = vec2(textureSize(screen_texture, 0));
 	vec2 pixel_count = tex_size / (pixel_size * 2.);
