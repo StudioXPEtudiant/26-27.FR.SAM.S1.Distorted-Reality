@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://jav2obgydvor" path="res://assets/textures/images.jpg" id="5_fcfvj"]
 [ext_resource type="Texture2D" uid="uid://c6pvwwwq02bcb" path="res://assets/textures/grass_normal.png" id="6_pa8r4"]
 [ext_resource type="Shader" uid="uid://c1qna4uchw74j" path="res://filter.gdshader" id="7_pa8r4"]
+[ext_resource type="Shader" uid="uid://ijqffyy4ygsq" path="res://invisible.gdshader" id="8_15mv3"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_fcfvj"]
 sky_top_color = Color(0.014298025, 0.010168722, 0.16554719, 1)
@@ -161,6 +162,13 @@ material = SubResource("ShaderMaterial_oj71b")
 flip_faces = true
 size = Vector2(2, 2)
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_upaf6"]
+render_priority = 0
+shader = ExtResource("8_15mv3")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_sq727"]
+material = SubResource("ShaderMaterial_upaf6")
+
 [node name="Level1" type="Node3D" unique_id=2098957030]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=136491192]
@@ -306,4 +314,9 @@ transform = Transform3D(-2.1855693e-07, 0, -1, 0, 1, 0, 1, 0, -2.1855693e-07, 0,
 
 [node name="filter" type="MeshInstance3D" parent="Camera3D" unique_id=545384555]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3113407e-08, 0, -0.29999995)
+visible = false
 mesh = SubResource("QuadMesh_eo2jr")
+
+[node name="hider" type="MeshInstance3D" parent="." unique_id=141366026]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 1.3000001, 0)
+mesh = SubResource("PlaneMesh_sq727")

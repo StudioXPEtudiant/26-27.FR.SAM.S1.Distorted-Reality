@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dcayf6gsyfxcc"]
+
+[resource]
+stencil_mode = 3
+stencil_flags = 2
+stencil_reference = 255
