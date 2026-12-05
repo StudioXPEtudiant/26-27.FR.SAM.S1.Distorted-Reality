@@ -51,81 +51,67 @@ cull_mode = 2
 material = SubResource("StandardMaterial3D_sq727")
 size = Vector2(8, 14)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_j6u7f"]
-cull_mode = 2
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4b8l2"]
+albedo_color = Color(0.97485083, 0.24380514, 0, 1)
+metallic = 0.54
+roughness = 0.55
+emission_enabled = true
+emission = Color(1, 0, 0, 1)
+emission_energy_multiplier = 0.15
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_oj71b"]
-lightmap_size_hint = Vector2i(12, 12)
-material = SubResource("StandardMaterial3D_j6u7f")
-size = Vector2(1, 6)
+[sub_resource type="BoxMesh" id="BoxMesh_ltyxi"]
+material = SubResource("StandardMaterial3D_4b8l2")
+size = Vector3(9, 1, 15)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e3sih"]
-cull_mode = 2
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fcfvj"]
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_2y5yt"]
-lightmap_size_hint = Vector2i(12, 12)
-material = SubResource("StandardMaterial3D_e3sih")
-size = Vector2(1, 14)
+[sub_resource type="BoxMesh" id="BoxMesh_pa8r4"]
+material = SubResource("StandardMaterial3D_fcfvj")
+size = Vector3(9.1, 0.305, 15.1)
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_2os1m"]
-lightmap_size_hint = Vector2i(12, 12)
-material = SubResource("StandardMaterial3D_e3sih")
-size = Vector2(1, 14)
+[sub_resource type="BoxMesh" id="BoxMesh_0pywc"]
+size = Vector3(0.05, 1, 6)
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_fcfvj"]
-lightmap_size_hint = Vector2i(12, 12)
-material = SubResource("StandardMaterial3D_e3sih")
-size = Vector2(1, 14)
+[sub_resource type="BoxMesh" id="BoxMesh_8qpnw"]
+size = Vector3(0.05, 1, 14)
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_pa8r4"]
-lightmap_size_hint = Vector2i(12, 12)
-material = SubResource("StandardMaterial3D_e3sih")
-size = Vector2(1, 2)
+[sub_resource type="BoxMesh" id="BoxMesh_2y5yt"]
+size = Vector3(0.05, 1, 14)
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_e3sih"]
-lightmap_size_hint = Vector2i(12, 12)
-material = SubResource("StandardMaterial3D_e3sih")
-size = Vector2(1, 1)
+[sub_resource type="BoxMesh" id="BoxMesh_go7sj"]
+size = Vector3(0.05, 1, 14)
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_go7sj"]
-lightmap_size_hint = Vector2i(12, 12)
-material = SubResource("StandardMaterial3D_e3sih")
-size = Vector2(1, 1)
+[sub_resource type="BoxMesh" id="BoxMesh_2os1m"]
+size = Vector3(1, 0.05, 2)
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_7nomh"]
-lightmap_size_hint = Vector2i(12, 12)
-material = SubResource("StandardMaterial3D_e3sih")
-size = Vector2(1, 1)
+[sub_resource type="BoxMesh" id="BoxMesh_6dial"]
+size = Vector3(0.05, 1, 1)
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_1s4pk"]
-lightmap_size_hint = Vector2i(12, 12)
-material = SubResource("StandardMaterial3D_e3sih")
-size = Vector2(1, 1)
+[sub_resource type="BoxMesh" id="BoxMesh_2aecg"]
+size = Vector3(0.05, 1, 1)
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_2aecg"]
-lightmap_size_hint = Vector2i(12, 12)
-material = SubResource("StandardMaterial3D_e3sih")
-size = Vector2(1, 1)
+[sub_resource type="BoxMesh" id="BoxMesh_h5nad"]
+size = Vector3(0.05, 1, 1)
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_6dial"]
-lightmap_size_hint = Vector2i(12, 12)
-material = SubResource("StandardMaterial3D_e3sih")
-size = Vector2(1, 1)
+[sub_resource type="BoxMesh" id="BoxMesh_xn851"]
+size = Vector3(0.05, 1, 1)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_go7sj"]
-cull_mode = 2
+[sub_resource type="BoxMesh" id="BoxMesh_ccja5"]
+size = Vector3(0.05, 1, 1)
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_7gny6"]
-lightmap_size_hint = Vector2i(12, 12)
-material = SubResource("StandardMaterial3D_go7sj")
-size = Vector2(1, 6)
+[sub_resource type="BoxMesh" id="BoxMesh_bv0tk"]
+size = Vector3(0.05, 1, 1)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x2xxo"]
-cull_mode = 2
+[sub_resource type="BoxMesh" id="BoxMesh_pfhv1"]
+size = Vector3(0.05, 1, 6)
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_j6u7f"]
-material = SubResource("StandardMaterial3D_x2xxo")
-size = Vector2(8, 3)
+[sub_resource type="BoxMesh" id="BoxMesh_15mv3"]
+size = Vector3(8, 3, 0.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_e3sih"]
+size = Vector3(8, 3, 0.05)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2aecg"]
 albedo_texture = ExtResource("5_fcfvj")
@@ -163,6 +149,14 @@ mesh = SubResource("PlaneMesh_eo2jr")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
 mesh = SubResource("PlaneMesh_15mv3")
 
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Level/ceilling" unique_id=316205325]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5137744, 0)
+mesh = SubResource("BoxMesh_ltyxi")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Level/ceilling" unique_id=1394229209]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5137744, 0)
+mesh = SubResource("BoxMesh_pa8r4")
+
 [node name="Light1" type="OmniLight3D" parent="Level/ceilling" unique_id=531674927]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2.9, 3)
 
@@ -178,60 +172,60 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2.9, -3)
 [node name="walls" type="StaticBody3D" parent="Level" unique_id=2142630863]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Level/walls" unique_id=152948741]
-transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -4, 0.5, 4)
-mesh = SubResource("PlaneMesh_oj71b")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0.5, 4)
+mesh = SubResource("BoxMesh_0pywc")
 
 [node name="MeshInstance3D3" type="MeshInstance3D" parent="Level/walls" unique_id=1935175354]
-transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -4, 2.5, 0)
-mesh = SubResource("PlaneMesh_2y5yt")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 2.5, 0)
+mesh = SubResource("BoxMesh_8qpnw")
 
 [node name="MeshInstance3D4" type="MeshInstance3D" parent="Level/walls" unique_id=1473449591]
-transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 4, 0.5, 0)
-mesh = SubResource("PlaneMesh_2os1m")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.5, 0)
+mesh = SubResource("BoxMesh_2y5yt")
 
 [node name="MeshInstance3D6" type="MeshInstance3D" parent="Level/walls" unique_id=495694629]
-transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 4, 2.5, 0)
-mesh = SubResource("PlaneMesh_fcfvj")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 2.5, 0)
+mesh = SubResource("BoxMesh_go7sj")
 
 [node name="MeshInstance3D5" type="MeshInstance3D" parent="Level/walls" unique_id=1736466425]
 transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 4, 1.5, 0)
-mesh = SubResource("PlaneMesh_pa8r4")
+mesh = SubResource("BoxMesh_2os1m")
 
 [node name="MeshInstance3D7" type="MeshInstance3D" parent="Level/walls" unique_id=1768889597]
-transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 4, 1.5, 6.5)
-mesh = SubResource("PlaneMesh_e3sih")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 1.5, 6.5)
+mesh = SubResource("BoxMesh_6dial")
 
 [node name="MeshInstance3D8" type="MeshInstance3D" parent="Level/walls" unique_id=2091663336]
-transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 4, 1.5, -6.5)
-mesh = SubResource("PlaneMesh_go7sj")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 1.5, -6.5)
+mesh = SubResource("BoxMesh_2aecg")
 
 [node name="MeshInstance3D11" type="MeshInstance3D" parent="Level/walls" unique_id=263453586]
-transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -4, 1.5, 6.5)
-mesh = SubResource("PlaneMesh_7nomh")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 1.5, 6.5)
+mesh = SubResource("BoxMesh_h5nad")
 
 [node name="MeshInstance3D12" type="MeshInstance3D" parent="Level/walls" unique_id=1187382920]
-transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -4, 1.5, -6.5)
-mesh = SubResource("PlaneMesh_1s4pk")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 1.5, -6.5)
+mesh = SubResource("BoxMesh_xn851")
 
 [node name="MeshInstance3D9" type="MeshInstance3D" parent="Level/walls" unique_id=524137923]
-transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -4, 1.5, -1.5)
-mesh = SubResource("PlaneMesh_2aecg")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 1.5, -1.5)
+mesh = SubResource("BoxMesh_ccja5")
 
 [node name="MeshInstance3D10" type="MeshInstance3D" parent="Level/walls" unique_id=1604098625]
-transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -4, 1.5, 1.5)
-mesh = SubResource("PlaneMesh_6dial")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 1.5, 1.5)
+mesh = SubResource("BoxMesh_bv0tk")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="Level/walls" unique_id=1889336199]
-transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -4, 0.5, -4)
-mesh = SubResource("PlaneMesh_7gny6")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0.5, -4)
+mesh = SubResource("BoxMesh_pfhv1")
 
 [node name="MeshInstance3D13" type="MeshInstance3D" parent="Level/walls" unique_id=846889990]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 1.5, -7)
-mesh = SubResource("PlaneMesh_j6u7f")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -7)
+mesh = SubResource("BoxMesh_15mv3")
 
 [node name="MeshInstance3D14" type="MeshInstance3D" parent="Level/walls" unique_id=1870214667]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 1.5, 7)
-mesh = SubResource("PlaneMesh_j6u7f")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 7)
+mesh = SubResource("BoxMesh_e3sih")
 
 [node name="grass" type="StaticBody3D" parent="Level" unique_id=1039413337]
 
