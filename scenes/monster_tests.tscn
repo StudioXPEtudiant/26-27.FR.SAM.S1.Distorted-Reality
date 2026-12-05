@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://dm4hiuj66dusc" path="res://monstres/monster1/monstre_1.tscn" id="1_wk8sv"]
 [ext_resource type="Script" uid="uid://bp3iopooxo2gu" path="res://scripts/monster_player_tester.gd" id="2_g17h8"]
 [ext_resource type="PackedScene" uid="uid://dlxhok80l5vyc" path="res://assets/models/human.fbx" id="3_t48l6"]
+[ext_resource type="Shader" uid="uid://c1qna4uchw74j" path="res://filter.gdshader" id="4_g17h8"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2x4j1"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -36,6 +37,17 @@ size = Vector3(5, 0.001, 5)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kpwn2"]
 size = Vector3(5, 0.001, 5)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_t48l6"]
+render_priority = 0
+shader = ExtResource("4_g17h8")
+shader_parameter/pixel_size = 1.0
+shader_parameter/levels = 70.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_kbmhx"]
+material = SubResource("ShaderMaterial_t48l6")
+flip_faces = true
+size = Vector2(2, 2)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_eo2jr"]
 size = Vector3(1, 3.935669, 1)
@@ -112,6 +124,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6693249, 3.1814976, -5.292
 [node name="Camera3D" type="Camera3D" parent="Target" unique_id=1547893009]
 transform = Transform3D(1, -3.5527137e-15, -1.5529406e-22, 0, -4.3711392e-08, 1, -3.5527137e-15, -1, -4.3711392e-08, 0, 8, 0)
 current = true
+
+[node name="filter" type="MeshInstance3D" parent="Target/Camera3D" unique_id=264484846]
+mesh = SubResource("QuadMesh_kbmhx")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Target" unique_id=1350588697]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0690644, 0)
