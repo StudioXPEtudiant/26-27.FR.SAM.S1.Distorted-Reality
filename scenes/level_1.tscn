@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://ygv4x066t4ye"]
+
+[ext_resource type="PackedScene" uid="uid://dlxhok80l5vyc" path="res://assets/models/human.fbx" id="1_014kd"]
+[ext_resource type="Texture2D" uid="uid://b1l85ajaoyno1" path="res://assets/floor1.jpg" id="2_rus8k"]
+[ext_resource type="Texture2D" uid="uid://vrvobai4dahg" path="res://assets/textures/floor1_ambient.png" id="3_4nkto"]
+[ext_resource type="Texture2D" uid="uid://crg376j6n1by6" path="res://assets/textures/floor1_normal.png" id="3_5xbjy"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_fcfvj"]
+sky_top_color = Color(0.014298025, 0.010168722, 0.16554719, 1)
+sky_horizon_color = Color(0.2784314, 0.1254902, 0.007843138, 1)
+sky_curve = 0.05683942
+ground_bottom_color = Color(0.028297922, 0.032510795, 0.2595541, 1)
+ground_horizon_color = Color(0.2784314, 0.1254902, 0.007843138, 1)
+ground_curve = 0.55715364
+
+[sub_resource type="Sky" id="Sky_pa8r4"]
+sky_material = SubResource("ProceduralSkyMaterial_fcfvj")
+
+[sub_resource type="Environment" id="Environment_15mv3"]
+background_mode = 2
+sky = SubResource("Sky_pa8r4")
+ambient_light_source = 2
+ambient_light_color = Color(6.9789587e-07, 0, 0.3833953, 1)
+ambient_light_energy = 0.07
+ssr_enabled = true
+ssao_enabled = true
+ssil_enabled = true
+glow_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oj71b"]
+albedo_texture = ExtResource("2_rus8k")
+normal_enabled = true
+normal_texture = ExtResource("3_5xbjy")
+ao_enabled = true
+ao_texture = ExtResource("3_4nkto")
+uv1_scale = Vector3(0.215, 0.215, 0.215)
+uv1_triplanar = true
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_eo2jr"]
+material = SubResource("StandardMaterial3D_oj71b")
+size = Vector2(8, 14)
+
+[node name="Level1" type="Node3D" unique_id=2098957030]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=136491192]
+environment = SubResource("Environment_15mv3")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=881395342]
+transform = Transform3D(0.8660253, -0.12940955, 0.48296297, -0.12940955, 0.87500006, 0.46650645, -0.482963, -0.46650642, 0.74102545, 0, 0, 0)
+light_energy = 0.164
+shadow_enabled = true
+
+[node name="human" parent="." unique_id=1540567303 instance=ExtResource("1_014kd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9140648, 0)
+
+[node name="Level" type="Node3D" parent="." unique_id=2025986758]
+
+[node name="floor" type="StaticBody3D" parent="Level" unique_id=202001118]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Level/floor" unique_id=1145160074]
+mesh = SubResource("PlaneMesh_eo2jr")
+
+[node name="walls" type="StaticBody3D" parent="Level" unique_id=2142630863]
